@@ -19,7 +19,7 @@ Use the following information to configure your server to use the {{site.data.ke
 {: shortdesc}
 
 SendGrid for Email Delivery is deprecated. As of 05 December 2026, SendGrid is no longer available for purchase. As of 05 November 2027, SendGrid is no longer supported. Existing SendGrid instances continue to operate and remain usable until 05 November 2027. For more information, see [Deprecation of SendGrid for Email Delivery]().
-{: deprecation}
+{: deprecated}
 
 ## Email delivery options
 {: #how-to-choose}
