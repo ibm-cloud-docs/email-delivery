@@ -6,14 +6,14 @@ lastupdated: "2026-12-08"
 
 keywords:
 
-
 subcollection: email-delivery
 
 ---
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deprecation of SendGrid for Email Delivery
+# Deprecation of SendGrid for Email Delivery}
+{: #deprecation}
 
 SendGrid for Email Delivery is deprecated. As of 05 December 2026, SendGrid is no longer available for purchase. As of 05 November 2027, SendGrid is no longer supported. Existing SendGrid instances continue to operate and remain usable until 05 November 2027.
 {: shortdesc}
@@ -25,9 +25,9 @@ The following table describes the details of the deprecation.
 
 | Date | Stage | Description |
 | --- | --- | --- |
-| 05 December 2026 | End of Marketing (EOM) | End of marketing. After this date, SendGrid is no longer available for purchase. For more information, see [Deprecation details](/docs/ssl-certificates?topic=ssl-certificates-deprecation#deprecation-details). |
+| 05 December 2026 | End of Marketing (EOM) | End of marketing. After this date, SendGrid is no longer available for purchase. |
 | Ongoing | Reminders | Periodic reminders are sent to remaining SSL Certificate users that the end of support date is coming.|
-| 05 November 2027 | End of Support (EOS) | SendGrid end of support. For more information, see [Deprecation details](). |
+| 05 November 2027 | End of Support (EOS) | SendGrid end of support. |
 {: caption="Deprecation timeline" caption-side="bottom"}
 
 ## Next steps for current users
@@ -47,7 +47,11 @@ See the following migration options.
 
 IBM Cloud Event Notifications (recommended).
 
-IBM Cloud Event Notifications is the recommended migration path for most clients. Event Notifications provides email delivery capabilities that integrate across IBM Cloud services with notification workflows within your IBM Cloud environment. For more information about IBM Cloud Event Notifications, see [What is Event Notifications?](/docs/event-notifications?topic=event-notifications-en-about). For more information about migrating to Event Notifications, see the [SendGrid migration tutorial](/docs/event-notifications?topic=event-notifications-sendgrid-migration-tutorial).
+IBM Cloud Event Notifications is the recommended migration path for most clients. Event Notifications provides email delivery capabilities that integrate across IBM Cloud services with notification workflows within your IBM Cloud environment. 
+
+For more information about IBM Cloud Event Notifications, see [What is Event Notifications?](/docs/event-notifications?topic=event-notifications-en-about). 
+
+For more information about migrating to Event Notifications, see the [SendGrid migration tutorial](/docs/event-notifications?topic=event-notifications-sendgrid-migration-tutorial).
 
 ### Twilio SendGrid
 {: #deprecation-migration-twilio}
