@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2014, 2024
-lastupdated: "2024-07-15"
+  years: 2014, 2026
+lastupdated: "2026-12-08"
 
 keywords: Email delivery server configuration, IIS MailEnable, SendGrid
 
@@ -14,6 +14,9 @@ subcollection: email-delivery
 
 # Configuring server-side email delivery service for IIS MailEnable and SendGrid
 {: #Email-delivery-server-configuration-IISMailEnable-SendGrid}
+
+SendGrid for Email Delivery is deprecated. As of 05 December 2026, SendGrid is no longer available for purchase. As of 05 November 2027, SendGrid is no longer supported. Existing SendGrid instances continue to operate and remain usable until 05 November 2027.
+{: deprecated}
 
 Complete the following steps to configure your server to use {{site.data.keyword.cloud}} email delivery service as a Smart Host. These examples are for standard Windows 2008 or 2012 server with MailEnable or IIS configured as your SMTP service.
 
