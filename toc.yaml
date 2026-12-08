@@ -2,7 +2,7 @@ toc:
   properties:
     subcollection: email-delivery
     version: 2
-    category: dev_ops
+    category: compute_classic
     audience: service
     href: /docs/email-delivery
     console-page: "/classic"
@@ -13,6 +13,7 @@ toc:
   - navgroup:
       id: learn
       topics:
+      - deprecation-sendgrid.md
       - index.md
       - about.md
   - navgroup:
