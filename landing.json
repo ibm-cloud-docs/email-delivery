@@ -42,9 +42,9 @@
       "type": "blog"
     }
   ],
- "section_devtools": {
+  "section_devtools": {
     "api": "https://sldn.softlayer.com/reference/softlayerapi/",
     "cli": "/docs/cli?topic=cli-cli-virtual-servers",
     "terraform": "https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/compute_vm_instance"
   }
-  }
+}

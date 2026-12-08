@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-19"
+lastupdated: "2026-12-08"
 
 keywords: email delivery faq
 
@@ -17,6 +17,9 @@ subcollection: email-delivery
 {: faq}
 
 Frequently asked questions for {{site.data.keyword.cloud}} Email Delivery for Classic might include questions about delivery options or information about SendGrid. To find all of the FAQs for {{site.data.keyword.cloud_notm}}, see our [FAQ library](/docs/faqs). {: shortdesc}
+
+SendGrid for Email Delivery is deprecated. As of 05 December 2026, SendGrid is no longer available for purchase. As of 05 November 2027, SendGrid is no longer supported. Existing SendGrid instances continue to operate and remain usable until 05 November 2027.
+{: deprecated}
 
 ## Can I use outbound email on port 25?
 {: #can-i-use-port25}

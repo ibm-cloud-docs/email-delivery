@@ -2,7 +2,7 @@
 
 copyright:
   years: 2014, 2026
-lastupdated: "2026-08-19"
+lastupdated: "2026-12-08"
 
 keywords: getting started email delivery
 
@@ -17,6 +17,9 @@ subcollection: email-delivery
 
 Use the following information to configure your server to use the {{site.data.keyword.cloud}} email delivery service.
 {: shortdesc}
+
+SendGrid for Email Delivery is deprecated. As of 05 December 2026, SendGrid is no longer available for purchase. As of 05 November 2027, SendGrid is no longer supported. Existing SendGrid instances continue to operate and remain usable until 05 November 2027. For more information, see [Deprecation of SendGrid for Email Delivery]().
+{: deprecation}
 
 ## Email delivery options
 {: #how-to-choose}
